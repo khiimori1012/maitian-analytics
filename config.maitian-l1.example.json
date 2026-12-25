@@ -1,0 +1,69 @@
+{
+  "name": "麦田 · 数据复盘",
+  "readOnly": true,
+  "plugin": "builtin-readonly",
+  "driver": "direct",
+  "accountTrafficAuto": true,
+  "chromePort": 9333,
+  "chromeProfile": "./chrome-profile",
+  "rootPath": ".",
+  "nasUrl": "",
+  "web": {
+    "host": "127.0.0.1",
+    "port": 8787,
+    "key": ""
+  },
+  "batches": [
+    [
+      "douyin"
+    ],
+    [
+      "channels",
+      "wechat"
+    ],
+    [
+      "youtube",
+      "x"
+    ]
+  ],
+  "auto": [],
+  "manual": [],
+  "disabled": [
+    "bilibili",
+    "instagram",
+    "kuaishou",
+    "threads",
+    "xhs",
+    "zhihu"
+  ],
+  "manualOnly": [
+    "xhs"
+  ],
+  "keepAlive": [
+    "channels",
+    "wechat"
+  ],
+  "keepAliveMinutes": 60,
+  "sampleHours": 6,
+  "schedules": {
+    "sales": {
+      "mode": "interval",
+      "minutes": 60
+    },
+    "daemon": {
+      "mode": "interval",
+      "minutes": 60
+    }
+  },
+  "xHandle": "",
+  "youtubeChannelId": "",
+  "feishuWebhook": "",
+  "learnLinks": false,
+  "site": null,
+  "board": null,
+  "tunnel": null,
+  "draftSources": {
+    "contentPublisherDrafts": "../content-publisher/drafts",
+    "videoPublisherProjects": "../video-publisher/projects"
+  }
+}

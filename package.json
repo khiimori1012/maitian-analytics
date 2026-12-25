@@ -1,0 +1,10 @@
+{
+  "name": "mdldm-maitian",
+  "version": "0.4.0",
+  "description": "麦田是面向创作者的多平台内容分析与发布看板，支持登记作品、追踪播放与互动、复盘涨粉和管理发布计划。",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.5" },
+  "bin": { "maitian": "src/hub.mjs" },
+  "repository": { "type": "git", "url": "https://github.com/khiimori1012/maitian-analytics.git" }
+}
